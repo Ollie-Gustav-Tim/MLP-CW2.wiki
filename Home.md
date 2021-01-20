@@ -1,4 +1,4 @@
-https://arxiv.org/pdf/1712.01815.pdf
+https://arxiv.org/pdf/1712.01815.pdf <br/>
 https://www.tensorflow.org/agents/api_docs/python/tf_agents/agents/CategoricalDqnAgent
 
 Inputs
