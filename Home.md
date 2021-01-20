@@ -3,7 +3,7 @@ https://www.tensorflow.org/agents/api_docs/python/tf_agents/agents/CategoricalDq
 
 Inputs
 
-(5 x 5 x 6) cards - 2 current and 1 next for each player
+(5 x 5 x 6) cards - 2 current and 1 next for each player <br/>
 (5 x 5 x 4) board - kings and pawns for each player
 
 Outputs
