@@ -1,6 +1,6 @@
 ## Useful links:
 
-* https://arxiv.org/pdf/1712.01815.* pdf
+* https://arxiv.org/pdf/1712.01815.pdf
 * https://www.tensorflow.org/agents/api_docs/python/tf_agents/agents/CategoricalDqnAgent
 * https://www.arcanewonders.com/resources/Onitama_Rulebook.PDF
 
