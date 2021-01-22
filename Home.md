@@ -2,6 +2,7 @@
 
 * https://arxiv.org/pdf/1712.01815.pdf
 * https://www.tensorflow.org/agents/api_docs/python/tf_agents/agents/CategoricalDqnAgent
+* https://github.com/hill-a/stable-baselines
 * https://www.arcanewonders.com/resources/Onitama_Rulebook.PDF
 
 #### Inputs
